@@ -202,9 +202,9 @@
     "slug": "tickets",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 1400,
     "timeDay": 669,
@@ -212,8 +212,7 @@
     "timeMonth": 944,
     "timeYear": 1499,
     "dailyMinutesDown": {
-      "2026-06-29": 31,
-      "2026-11-30": 3
+      "2026-06-29": 31
     }
   },
   {
@@ -277,7 +276,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-30": 562,
+      "2026-11-30": 576,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
@@ -649,9 +648,9 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.95%",
     "uptimeWeek": "99.68%",
     "uptimeMonth": "99.82%",
     "uptimeYear": "99.76%",
@@ -670,7 +669,8 @@
       "2026-11-17": 1,
       "2026-11-22": 16,
       "2026-11-24": 16,
-      "2026-11-28": 16
+      "2026-11-28": 16,
+      "2026-11-30": 1
     }
   },
   {
