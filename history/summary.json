@@ -58,7 +58,7 @@
     "timeDay": 3660,
     "timeWeek": 4139,
     "timeMonth": 3970,
-    "timeYear": 3013,
+    "timeYear": 3014,
     "dailyMinutesDown": {
       "2026-01-09": 36,
       "2026-02-20": 980,
@@ -85,7 +85,7 @@
     "timeDay": 438,
     "timeWeek": 511,
     "timeMonth": 495,
-    "timeYear": 470,
+    "timeYear": 469,
     "dailyMinutesDown": {
       "2026-02-20": 980,
       "2026-03-03": 17,
@@ -103,12 +103,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "93.51%",
+    "uptimeYear": "93.52%",
     "time": 2767,
     "timeDay": 469,
     "timeWeek": 605,
     "timeMonth": 601,
-    "timeYear": 2853,
+    "timeYear": 2858,
     "dailyMinutesDown": {
       "2025-12-30": 1038,
       "2025-12-29": 1440,
@@ -157,7 +157,7 @@
     "timeDay": 1393,
     "timeWeek": 1715,
     "timeMonth": 1684,
-    "timeYear": 1314,
+    "timeYear": 1315,
     "dailyMinutesDown": {
       "2026-01-09": 39,
       "2026-02-20": 980,
@@ -180,7 +180,7 @@
     "timeDay": 1195,
     "timeWeek": 1285,
     "timeMonth": 1238,
-    "timeYear": 1003,
+    "timeYear": 1004,
     "dailyMinutesDown": {
       "2026-01-09": 36,
       "2026-02-20": 979,
@@ -203,7 +203,7 @@
     "timeDay": 756,
     "timeWeek": 953,
     "timeMonth": 939,
-    "timeYear": 1497,
+    "timeYear": 1498,
     "dailyMinutesDown": {
       "2026-06-29": 31
     }
@@ -269,7 +269,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 1357,
+      "2026-12-07": 1397,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -641,14 +641,14 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "99.39%",
-    "uptimeWeek": "97.77%",
-    "uptimeMonth": "99.30%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "97.78%",
+    "uptimeMonth": "99.31%",
     "uptimeYear": "99.72%",
     "time": 130,
-    "timeDay": 128,
+    "timeDay": 127,
     "timeWeek": 133,
     "timeMonth": 131,
     "timeYear": 131,
@@ -665,7 +665,7 @@
       "2026-11-28": 16,
       "2026-12-01": 13,
       "2026-12-02": 204,
-      "2026-12-07": 9
+      "2026-12-07": 8
     }
   },
   {
