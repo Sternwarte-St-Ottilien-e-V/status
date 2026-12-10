@@ -58,7 +58,7 @@
     "timeDay": 3120,
     "timeWeek": 4099,
     "timeMonth": 3954,
-    "timeYear": 3019,
+    "timeYear": 3022,
     "dailyMinutesDown": {
       "2026-01-09": 36,
       "2026-02-20": 980,
@@ -103,12 +103,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.06%",
+    "uptimeYear": "94.07%",
     "time": 2766,
     "timeDay": 500,
     "timeWeek": 614,
     "timeMonth": 609,
-    "timeYear": 2854,
+    "timeYear": 2859,
     "dailyMinutesDown": {
       "2025-12-30": 1038,
       "2025-12-29": 1440,
@@ -130,7 +130,6 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
       "2026-02-20": 980,
       "2026-03-03": 17,
       "2026-04-09": 39,
@@ -155,7 +154,7 @@
     "timeDay": 1310,
     "timeWeek": 1703,
     "timeMonth": 1675,
-    "timeYear": 1317,
+    "timeYear": 1318,
     "dailyMinutesDown": {
       "2026-01-09": 39,
       "2026-02-20": 980,
@@ -178,7 +177,7 @@
     "timeDay": 943,
     "timeWeek": 1285,
     "timeMonth": 1229,
-    "timeYear": 1005,
+    "timeYear": 1006,
     "dailyMinutesDown": {
       "2026-01-09": 36,
       "2026-02-20": 979,
@@ -201,7 +200,7 @@
     "timeDay": 819,
     "timeWeek": 952,
     "timeMonth": 933,
-    "timeYear": 1496,
+    "timeYear": 1497,
     "dailyMinutesDown": {
       "2026-06-29": 31
     }
@@ -243,7 +242,7 @@
     "timeDay": 451,
     "timeWeek": 580,
     "timeMonth": 565,
-    "timeYear": 525,
+    "timeYear": 526,
     "dailyMinutesDown": {
       "2026-02-13": 4,
       "2026-02-20": 979,
@@ -267,7 +266,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 1387,
+      "2026-12-10": 9,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -630,8 +630,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -639,11 +638,11 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.30%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.31%",
     "uptimeYear": "99.72%",
     "time": 130,
     "timeDay": 135,
@@ -664,7 +663,7 @@
       "2026-12-01": 13,
       "2026-12-02": 204,
       "2026-12-07": 7,
-      "2026-12-09": 2
+      "2026-12-10": 1
     }
   },
   {
