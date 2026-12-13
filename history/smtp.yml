@@ -1,7 +1,7 @@
 url: $SMTP
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-13T09:28:51.097Z
+status: up
+code: 200
+responseTime: 130
+lastUpdated: 2026-12-13T09:35:07.723Z
 startTime: 2021-10-25T08:25:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
