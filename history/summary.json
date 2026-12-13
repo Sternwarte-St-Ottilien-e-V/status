@@ -187,20 +187,20 @@
     "url": "$TICKETS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "tickets",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 1391,
     "timeDay": 735,
-    "timeWeek": 802,
-    "timeMonth": 887,
-    "timeYear": 1489,
+    "timeWeek": 795,
+    "timeMonth": 883,
+    "timeYear": 1487,
     "dailyMinutesDown": {
       "2026-06-29": 31,
-      "2026-12-13": 1
+      "2026-12-13": 2
     }
   },
   {
@@ -264,7 +264,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 548,
+      "2026-12-13": 550,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
