@@ -1,7 +1,7 @@
 url: $TICKETS
-status: up
-code: 200
-responseTime: 1350
-lastUpdated: 2026-12-15T21:15:32.371Z
+status: down
+code: 503
+responseTime: 548
+lastUpdated: 2026-12-15T21:24:44.658Z
 startTime: 2021-10-25T08:25:45.000Z
 generator: Upptime <https://github.com/upptime/upptime>
