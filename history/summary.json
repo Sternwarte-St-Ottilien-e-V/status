@@ -33,7 +33,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
     "time": 544,
-    "timeDay": 728,
+    "timeDay": 895,
     "timeWeek": 1093,
     "timeMonth": 1268,
     "timeYear": 558,
@@ -185,19 +185,20 @@
     "url": "$TICKETS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "tickets",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 1387,
-    "timeDay": 776,
-    "timeWeek": 826,
-    "timeMonth": 887,
-    "timeYear": 1479,
+    "timeDay": 738,
+    "timeWeek": 810,
+    "timeMonth": 878,
+    "timeYear": 1476,
     "dailyMinutesDown": {
-      "2026-06-29": 31
+      "2026-06-29": 31,
+      "2026-12-15": 5
     }
   },
   {
@@ -229,9 +230,9 @@
     "slug": "newsletter",
     "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "6.40%",
-    "uptimeWeek": "86.63%",
-    "uptimeMonth": "96.92%",
+    "uptimeDay": "5.88%",
+    "uptimeWeek": "86.55%",
+    "uptimeMonth": "96.91%",
     "uptimeYear": "99.52%",
     "time": 518,
     "timeDay": 305,
@@ -242,7 +243,7 @@
       "2026-02-13": 4,
       "2026-02-20": 979,
       "2026-10-21": 195,
-      "2026-12-15": 1282,
+      "2026-12-15": 1290,
       "2026-12-14": 65
     }
   },
@@ -263,7 +264,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1282,
+      "2026-12-15": 1290,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -635,10 +636,10 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.76%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.77%",
     "uptimeMonth": "99.27%",
     "uptimeYear": "99.72%",
     "time": 130,
@@ -661,7 +662,7 @@
       "2026-12-02": 204,
       "2026-12-07": 7,
       "2026-12-10": 23,
-      "2026-12-15": 2
+      "2026-12-15": 1
     }
   },
   {
