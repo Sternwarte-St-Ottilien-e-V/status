@@ -187,8 +187,8 @@
     "slug": "tickets",
     "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "98.82%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "98.68%",
+    "uptimeWeek": "99.81%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.99%",
     "time": 1387,
@@ -198,7 +198,7 @@
     "timeYear": 1476,
     "dailyMinutesDown": {
       "2026-06-29": 31,
-      "2026-12-15": 17
+      "2026-12-15": 19
     }
   },
   {
@@ -230,9 +230,9 @@
     "slug": "newsletter",
     "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "5.05%",
-    "uptimeWeek": "86.44%",
-    "uptimeMonth": "96.88%",
+    "uptimeDay": "4.91%",
+    "uptimeWeek": "86.42%",
+    "uptimeMonth": "96.87%",
     "uptimeYear": "99.52%",
     "time": 518,
     "timeDay": 305,
@@ -243,7 +243,7 @@
       "2026-02-13": 4,
       "2026-02-20": 979,
       "2026-10-21": 195,
-      "2026-12-15": 1302,
+      "2026-12-15": 1304,
       "2026-12-14": 65
     }
   },
@@ -264,7 +264,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1302,
+      "2026-12-15": 1304,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -636,14 +636,14 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
+    "status": "up",
     "uptime": "99.23%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.77%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.75%",
     "uptimeMonth": "99.27%",
     "uptimeYear": "99.72%",
     "time": 130,
-    "timeDay": 130,
+    "timeDay": 131,
     "timeWeek": 131,
     "timeMonth": 131,
     "timeYear": 131,
@@ -662,7 +662,7 @@
       "2026-12-02": 204,
       "2026-12-07": 7,
       "2026-12-10": 23,
-      "2026-12-15": 1
+      "2026-12-15": 2
     }
   },
   {
