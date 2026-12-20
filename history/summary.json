@@ -103,7 +103,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.92%",
+    "uptimeYear": "96.93%",
     "time": 2761,
     "timeDay": 0,
     "timeWeek": 658,
@@ -261,7 +261,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 595,
+      "2026-12-20": 602,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -633,11 +633,11 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "97.62%",
-    "uptimeWeek": "99.05%",
-    "uptimeMonth": "99.11%",
+    "uptimeDay": "97.69%",
+    "uptimeWeek": "99.06%",
+    "uptimeMonth": "99.12%",
     "uptimeYear": "99.70%",
     "time": 130,
     "timeDay": 126,
@@ -662,7 +662,7 @@
       "2026-12-17": 44,
       "2026-12-18": 17,
       "2026-12-19": 32,
-      "2026-12-20": 2
+      "2026-12-20": 0
     }
   },
   {
@@ -678,7 +678,7 @@
     "uptimeYear": "99.78%",
     "time": 130,
     "timeDay": 0,
-    "timeWeek": 143,
+    "timeWeek": 146,
     "timeMonth": 142,
     "timeYear": 130,
     "dailyMinutesDown": {
