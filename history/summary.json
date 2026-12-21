@@ -49,7 +49,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "nextcloud",
     "status": "up",
-    "uptime": "99.62%",
+    "uptime": "99.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -260,7 +260,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 915,
+      "2026-12-21": 936,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -632,11 +632,11 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "99.42%",
-    "uptimeWeek": "98.99%",
-    "uptimeMonth": "99.10%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.05%",
+    "uptimeMonth": "99.11%",
     "uptimeYear": "99.70%",
     "time": 130,
     "timeDay": 128,
@@ -661,7 +661,7 @@
       "2026-12-17": 44,
       "2026-12-18": 17,
       "2026-12-19": 32,
-      "2026-12-21": 9
+      "2026-12-21": 3
     }
   },
   {
