@@ -1,7 +1,7 @@
 url: https://sternwarte-ottilien.de
-status: up
-code: 200
-responseTime: 900
-lastUpdated: 2026-12-29T04:31:44.580Z
+status: down
+code: 503
+responseTime: 469
+lastUpdated: 2026-12-31T17:32:28.719Z
 startTime: 2021-10-25T08:25:28.000Z
 generator: Upptime <https://github.com/upptime/upptime>
