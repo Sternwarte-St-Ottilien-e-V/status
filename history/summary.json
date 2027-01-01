@@ -36,7 +36,7 @@
     "timeDay": 979,
     "timeWeek": 991,
     "timeMonth": 1154,
-    "timeYear": 588,
+    "timeYear": 589,
     "dailyMinutesDown": {
       "2026-02-20": 981,
       "2026-03-03": 17,
@@ -58,7 +58,7 @@
     "timeDay": 3100,
     "timeWeek": 3414,
     "timeMonth": 3889,
-    "timeYear": 3081,
+    "timeYear": 3082,
     "dailyMinutesDown": {
       "2026-01-09": 36,
       "2026-02-20": 980,
@@ -108,7 +108,7 @@
     "timeDay": 439,
     "timeWeek": 593,
     "timeMonth": 627,
-    "timeYear": 2881,
+    "timeYear": 2886,
     "dailyMinutesDown": {
       "2026-02-20": 980,
       "2026-03-03": 17,
@@ -134,7 +134,7 @@
     "timeDay": 1298,
     "timeWeek": 1420,
     "timeMonth": 1624,
-    "timeYear": 1345,
+    "timeYear": 1346,
     "dailyMinutesDown": {
       "2026-01-09": 39,
       "2026-02-20": 980,
@@ -180,7 +180,7 @@
     "timeDay": 697,
     "timeWeek": 951,
     "timeMonth": 894,
-    "timeYear": 1471,
+    "timeYear": 1472,
     "dailyMinutesDown": {
       "2026-06-29": 31,
       "2026-12-15": 42
@@ -223,7 +223,7 @@
     "timeDay": 392,
     "timeWeek": 485,
     "timeMonth": 523,
-    "timeYear": 521,
+    "timeYear": 522,
     "dailyMinutesDown": {
       "2026-02-13": 4,
       "2026-02-20": 979,
@@ -251,7 +251,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 1386,
+      "2027-01-01": 1434,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -623,11 +623,11 @@
     "url": "$SMTP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.20%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.21%",
     "uptimeYear": "99.69%",
     "time": 130,
     "timeDay": 131,
@@ -655,7 +655,7 @@
       "2026-12-21": 2,
       "2026-12-22": 2,
       "2026-12-29": 17,
-      "2027-01-01": 2
+      "2027-01-01": 1
     }
   },
   {
